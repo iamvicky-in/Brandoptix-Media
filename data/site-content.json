@@ -1,0 +1,667 @@
+{
+  "settings": {
+    "brandName": "Brandoptix Media",
+    "parentAttribution": "by Brandoptix",
+    "tagline": "Performance Marketing & Creative Studio",
+    "logoLightUrl": "/api/media/images/1796638175635-brx-media-transparent-logo.png",
+    "logoDarkUrl": "/api/media/images/1796638273908-brx-media-transparent-logo-1.png",
+    "preloaderLogoUrl": "/api/media/images/1796638277575-brx-media-transparent-logo-1.png",
+    "email": "media@brandoptix.in",
+    "phone": "+91 9098297921",
+    "whatsappNumber": "919098297921",
+    "location": "Roorkee, Uttarakhand, India",
+    "serviceReach": "Working with ambitious businesses across India & worldwide.",
+    "parentWebsiteUrl": "https://brandoptix.in",
+    "crmLoginUrl": "https://crm.brandoptix.in",
+    "social": {
+      "instagram": "https://www.instagram.com/brandoptix/",
+      "linkedin": "https://www.linkedin.com/company/brandoptiix?originalSubdomain=in",
+      "youtube": "https://www.youtube.com/@BrandoptiX",
+      "facebook": "https://www.facebook.com/brandoptix/"
+    },
+    "tickerItems": [
+      "Permo",
+      "hello",
+      "Hey",
+      "How",
+      "What",
+      "hdjs"
+    ],
+    "navLinks": [
+      {
+        "href": "/services",
+        "label": "Services",
+        "enabled": true
+      },
+      {
+        "href": "/work",
+        "label": "Work",
+        "enabled": true
+      },
+      {
+        "href": "/blog",
+        "label": "Blog",
+        "enabled": true
+      },
+      {
+        "href": "/about",
+        "label": "About",
+        "enabled": true
+      },
+      {
+        "href": "/contact",
+        "label": "Contact",
+        "enabled": true
+      }
+    ],
+    "headerCtaLabel": "Book a Call",
+    "headerCtaHref": "/contact#book",
+    "footerPoweredBy": "Powered by Brandoptix"
+  },
+  "hero": {
+    "eyebrow": "Brandoptix Media · by Brandoptix",
+    "headline": "Performance marketing & creative built to scale.",
+    "subheadline": "We combine disciplined paid media with studio-grade social storytelling for businesses ready to grow faster.",
+    "primaryCtaLabel": "Book a Strategy Call",
+    "secondaryCtaLabel": "View Our Work",
+    "heroImage": "/images/studio-direction.jpg",
+    "pillars": [
+      {
+        "index": "01",
+        "title": "Paid Acquisition",
+        "detail": "Meta, Google, and LinkedIn campaigns optimized for real leads and revenue."
+      },
+      {
+        "index": "02",
+        "title": "Creative Production",
+        "detail": "Reels, ad creatives, and brand storytelling produced in-house."
+      },
+      {
+        "index": "03",
+        "title": "Full Transparency",
+        "detail": "Live deliverables and reporting inside the Brandoptix CRM."
+      }
+    ],
+    "proofStats": [
+      {
+        "value": "20+",
+        "label": "Clients Served",
+        "context": "Across commerce, services & creators"
+      },
+      {
+        "value": "50+",
+        "label": "Projects Delivered",
+        "context": "Campaigns, media & web systems"
+      },
+      {
+        "value": "4.8★",
+        "label": "Client Rating",
+        "context": "Long-term studio partnerships"
+      }
+    ],
+    "secondaryHeroImage": "/images/reel-filming.jpg"
+  },
+  "philosophy": {
+    "eyebrow": "Our Approach",
+    "headline": "Media buying and creative direction under one roof.",
+    "lead": "Great ads fail without strong creative. Great content stalls without targeted distribution. We run both together.",
+    "image": "/images/strategy-craft.jpg",
+    "steps": [
+      {
+        "index": "01",
+        "title": "Audit & Strategy",
+        "description": "We review your offer, funnel, and audience before spending a rupee."
+      },
+      {
+        "index": "02",
+        "title": "Creative Sprint",
+        "description": "Our studio scripts, shoots, and edits ad creatives built to stop the scroll."
+      },
+      {
+        "index": "03",
+        "title": "Paid Launch",
+        "description": "Disciplined campaigns go live across Meta, Google, and LinkedIn."
+      },
+      {
+        "index": "04",
+        "title": "Scale & Report",
+        "description": "Winning ads get scaled while you track progress inside Brandoptix CRM."
+      }
+    ]
+  },
+  "services": [
+    {
+      "id": "srv-paid-social",
+      "index": "01",
+      "pillar": "Performance Marketing",
+      "title": "Meta & Instagram Paid Ads",
+      "summary": "Full-funnel paid social campaigns driven by rapid creative testing and clean conversion tracking.",
+      "platforms": [
+        "Meta Ads",
+        "Instagram",
+        "WhatsApp Leads"
+      ],
+      "deliverables": [
+        "Pixel & Conversions API setup",
+        "Weekly video & static ad testing",
+        "Retargeting & WhatsApp lead flows",
+        "Clear ROI & spend reporting"
+      ],
+      "idealFor": "D2C brands, clinics, retail & local businesses",
+      "videos": [
+        {
+          "id": "sv-paid-1",
+          "title": "Paid Social Ad Hook Sample",
+          "label": "Meta & Instagram Campaign",
+          "videoUrl": "https://www.instagram.com/p/DfWaIwMIiS2/",
+          "thumbnailUrl": "/images/studio-direction.jpg"
+        },
+        {
+          "id": "sv-paid-2",
+          "title": "Conversion Creative Breakdown",
+          "label": "Brandoptix Media on YouTube",
+          "videoUrl": "https://www.youtube.com/@BrandoptiX",
+          "thumbnailUrl": "/images/strategy-craft.jpg"
+        }
+      ],
+      "image": "/images/studio-direction.jpg"
+    },
+    {
+      "id": "srv-search-b2b",
+      "index": "02",
+      "pillar": "Performance Marketing",
+      "title": "Google Search & LinkedIn Ads",
+      "summary": "High-intent search and B2B campaigns that capture buyers actively looking for your service.",
+      "platforms": [
+        "Google Search",
+        "YouTube",
+        "LinkedIn Ads"
+      ],
+      "deliverables": [
+        "High-intent keyword architecture",
+        "Landing page & call tracking",
+        "Decision-maker LinkedIn targeting",
+        "YouTube awareness sequences"
+      ],
+      "idealFor": "B2B companies, real estate, education & services",
+      "videos": [
+        {
+          "id": "sv-search-1",
+          "title": "Search & B2B Lead Funnel",
+          "label": "Brandoptix Channel",
+          "videoUrl": "https://www.youtube.com/@BrandoptiX",
+          "thumbnailUrl": "/images/strategy-craft.jpg"
+        },
+        {
+          "id": "sv-search-2",
+          "title": "Agency Campaign Highlights",
+          "label": "Brandoptix on Instagram",
+          "videoUrl": "https://www.instagram.com/brandoptix/",
+          "thumbnailUrl": "/images/studio-direction.jpg"
+        }
+      ],
+      "image": "/images/strategy-craft.jpg"
+    },
+    {
+      "id": "srv-social-mgmt",
+      "index": "03",
+      "pillar": "Social & Creative",
+      "title": "Social Media Management",
+      "summary": "Consistent editorial calendars and visual storytelling that turn profile visits into inquiries.",
+      "platforms": [
+        "Instagram",
+        "LinkedIn",
+        "YouTube Shorts"
+      ],
+      "deliverables": [
+        "Monthly content calendar & direction",
+        "Carousels, brand posts & copywriting",
+        "Profile & bio conversion polish",
+        "Consistent publishing & insights"
+      ],
+      "idealFor": "Founders, consumer brands & growing businesses",
+      "videos": [
+        {
+          "id": "sv-social-1",
+          "title": "Editorial Social Feed Showcase",
+          "label": "Instagram Reel",
+          "videoUrl": "https://www.instagram.com/p/DfWaIwMIiS2/",
+          "thumbnailUrl": "/images/creative-production.jpg"
+        },
+        {
+          "id": "sv-social-2",
+          "title": "Content Calendar Production",
+          "label": "Brandoptix Reels",
+          "videoUrl": "https://www.instagram.com/brandoptix/",
+          "thumbnailUrl": "/images/studio-direction.jpg"
+        }
+      ],
+      "image": "/images/reel-filming.jpg"
+    },
+    {
+      "id": "srv-video-prod",
+      "index": "04",
+      "pillar": "Social & Creative",
+      "title": "Reels, Editing & Ad Production",
+      "summary": "Sharp storytelling, pacing, and motion edits designed specifically for modern feeds and ad auctions.",
+      "platforms": [
+        "Reels",
+        "YouTube",
+        "Video Ads"
+      ],
+      "deliverables": [
+        "Hook scripting & shot planning",
+        "Dynamic editing & color grading",
+        "Founder & product showcase reels",
+        "Multi-format ad exports (9:16, 4:5, 16:9)"
+      ],
+      "idealFor": "Creators, personal brands & product-led companies",
+      "videos": [
+        {
+          "id": "sv-video-1",
+          "title": "Studio Production & Reel Cut",
+          "label": "Instagram Showcase",
+          "videoUrl": "https://www.instagram.com/p/DfWaIwMIiS2/",
+          "thumbnailUrl": "/images/creative-production.jpg"
+        },
+        {
+          "id": "sv-video-2",
+          "title": "Visual Storytelling Films",
+          "label": "Brandoptix YouTube",
+          "videoUrl": "https://www.youtube.com/@BrandoptiX",
+          "thumbnailUrl": "/images/strategy-craft.jpg"
+        }
+      ],
+      "image": "/images/creative-production.jpg"
+    }
+  ],
+  "caseStudies": [
+    {
+      "id": "cs-visual-storytelling",
+      "slug": "creator-visual-storytelling-system",
+      "title": "Editorial Reels & Visual Storytelling",
+      "clientType": "Binita Ramchandani · Creator Brand",
+      "category": "Social & Creative",
+      "year": "2026",
+      "summary": "A repeatable short-form editing and storytelling workflow built for high retention.",
+      "challenge": "Maintaining a consistent weekly cadence without losing authentic storytelling depth.",
+      "execution": "Created a dedicated scripting-to-edit pipeline with clean pacing and visual rhythm.",
+      "outcomes": [
+        {
+          "metric": "Weekly",
+          "label": "Content Cadence"
+        },
+        {
+          "metric": "4.9 / 5",
+          "label": "Client Rating"
+        }
+      ],
+      "image": "/images/creative-production.jpg",
+      "featured": true
+    },
+    {
+      "id": "cs-full-funnel-commerce",
+      "slug": "full-funnel-meta-search-architecture",
+      "title": "Creative-Led Paid Social Funnel",
+      "clientType": "D2C & Consumer Growth",
+      "category": "Performance Marketing",
+      "year": "2026",
+      "summary": "Weekly creative hook sprints paired with segmented Meta & Google Search campaigns.",
+      "challenge": "Ad fatigue and rising CPMs made cost per acquisition unpredictable.",
+      "execution": "Launched structured creative testing alongside server-side CAPI attribution.",
+      "outcomes": [
+        {
+          "metric": "Weekly",
+          "label": "Creative Refreshes"
+        },
+        {
+          "metric": "3-Tier",
+          "label": "Funnel Structure"
+        }
+      ],
+      "image": "/images/studio-direction.jpg",
+      "featured": true
+    },
+    {
+      "id": "cs-integrated-growth",
+      "slug": "local-service-lead-generation-system",
+      "title": "Multi-Channel Lead & CRM Engine",
+      "clientType": "Service & B2B Growth",
+      "category": "Full-Funnel Growth",
+      "year": "2026",
+      "summary": "Google & Meta lead campaigns routed straight into WhatsApp and Brandoptix CRM.",
+      "challenge": "Unqualified ad leads were going cold without structured follow-up.",
+      "execution": "Connected ad messaging, clean landing pages, and live CRM pipeline tracking.",
+      "outcomes": [
+        {
+          "metric": "Unified",
+          "label": "Ads + CRM Sync"
+        },
+        {
+          "metric": "Faster",
+          "label": "Lead Response"
+        }
+      ],
+      "image": "/images/strategy-craft.jpg",
+      "featured": true
+    }
+  ],
+  "videos": [
+    {
+      "id": "vid_1796323004619",
+      "title": "New Video Showcase",
+      "category": "Client Testimonial",
+      "clientOrLabel": "Client / Project Name",
+      "duration": "0:06",
+      "videoUrl": "/videos/brandoptix-showreel.mp4",
+      "thumbnailUrl": "/images/creative-production.jpg",
+      "featured": true
+    },
+    {
+      "id": "vid_1796322998610",
+      "title": "New Video Showcase",
+      "category": "Client Testimonial",
+      "clientOrLabel": "Client / Project Name",
+      "duration": "0:06",
+      "videoUrl": "/videos/brandoptix-showreel.mp4",
+      "thumbnailUrl": "/images/creative-production.jpg",
+      "featured": true
+    },
+    {
+      "id": "vid-brand-reel",
+      "title": "Brandoptix Studio Showreel",
+      "category": "Brand Work",
+      "clientOrLabel": "Brandoptix Media Production",
+      "videoUrl": "https://drive.google.com/file/d/19NNRzYEhAG3fE2p-gElihsG9W6d8jypS/view?usp=sharing",
+      "thumbnailUrl": "/images/creative-production.jpg",
+      "featured": true
+    },
+    {
+      "id": "vid-client-story",
+      "title": "Visual Storytelling & Creator Edits",
+      "category": "Client Testimonial",
+      "clientOrLabel": "Binita Ramchandani · Creator Partner",
+      "videoUrl": "/api/media/videos/1796292847046-emergency-fund-video---sd---nov-2026.mp4",
+      "thumbnailUrl": "/api/media/images/1796292861582-reel-3-cover---sd---nov-2026-1.jpg",
+      "featured": true
+    },
+    {
+      "id": "vid-ad-creative",
+      "title": "Performance Ad Creative Cut",
+      "category": "Reels & Ads",
+      "clientOrLabel": "Paid Social Hook Sprint",
+      "videoUrl": "https://www.youtube.com/@BrandoptiX",
+      "thumbnailUrl": "/images/strategy-craft.jpg",
+      "featured": true
+    }
+  ],
+  "about": {
+    "eyebrow": "About Us",
+    "headline": "The marketing & creative studio inside Brandoptix.",
+    "storyLead": "Headquartered in Roorkee, Uttarakhand, Brandoptix Media partners with businesses of every size across India and globally.",
+    "storyBody": "Instead of juggling separate freelance editors, ad buyers, and web agencies, you get one coordinated unit backed by Brandoptix's engineering and CRM platform.",
+    "parentNoteTitle": "Backed by Brandoptix",
+    "parentNoteBody": "Need custom websites, e-commerce builds, or CRM automation alongside your marketing? Our parent company Brandoptix handles the full tech stack.",
+    "studioImage": "/images/creative-production.jpg",
+    "team": [
+      {
+        "id": "tm-vicky",
+        "name": "Vicky Sharma",
+        "role": "Founder & CEO",
+        "specialty": "Growth Strategy",
+        "photoUrl": "/api/media/images/1796320753512-whatsapp-image-2026-10-24-at-14-38-38.jpeg"
+      },
+      {
+        "id": "tm-abhishek",
+        "name": "Abhishek Maurya",
+        "role": "Co-Founder & CTO",
+        "specialty": "MarTech & CRM",
+        "photoUrl": "/api/media/images/1796320759202-31bd5e26-7dee-455d-b916-3faf435f443e.png"
+      },
+      {
+        "id": "tm-naman",
+        "name": "Naman Garg",
+        "role": "Social Media Manager",
+        "specialty": "Content & Growth"
+      },
+      {
+        "id": "tm-siddhi",
+        "name": "Siddhi Gupta",
+        "role": "Content Creator",
+        "specialty": "Storytelling"
+      },
+      {
+        "id": "tm-dev",
+        "name": "Dev Mittal",
+        "role": "Video Editor",
+        "specialty": "Reels & Post"
+      },
+      {
+        "id": "tm-vivek",
+        "name": "Vivek Rana",
+        "role": "Project Manager",
+        "specialty": "Client Delivery"
+      }
+    ],
+    "teamSectionEyebrow": "Studio Team",
+    "teamSectionTitle": "The people behind your campaigns."
+  },
+  "testimonials": [
+    {
+      "id": "tst-binita",
+      "quote": "Work has been up to the mark always, especially editing and weaving storytelling via visuals.",
+      "author": "Binita Ramchandani",
+      "role": "Influencer & Content Creator",
+      "company": "Creator Partner"
+    },
+    {
+      "id": "tst-pooja",
+      "quote": "Having content production and paid campaigns under one Brandoptix team saved us months of coordination.",
+      "author": "Pooja Mehta",
+      "role": "Co-Founder",
+      "company": "GreenLeaf Store"
+    },
+    {
+      "id": "tst-anita",
+      "quote": "Clear communication, punctual deliverables, and steady growth in inbound inquiries.",
+      "author": "Anita Patel",
+      "role": "Owner",
+      "company": "Patel Enterprises"
+    }
+  ],
+  "faqs": [
+    {
+      "id": "faq-1",
+      "question": "How is Brandoptix Media connected to Brandoptix?",
+      "answer": "Brandoptix Media is the dedicated performance marketing and creative production arm of Brandoptix (brandoptix.in), backed by our shared CRM and engineering team."
+    },
+    {
+      "id": "faq-2",
+      "question": "What types of businesses do you work with?",
+      "answer": "We work with all types of businesses — D2C brands, local businesses, B2B companies, service providers, and creators."
+    },
+    {
+      "id": "faq-3",
+      "question": "Can we book just creative production or just paid ads?",
+      "answer": "Yes. You can partner with us for full-funnel growth or choose dedicated Paid Media or Social & Video Production retainers."
+    },
+    {
+      "id": "faq-4",
+      "question": "How do you report campaign progress?",
+      "answer": "Every client gets transparent deliverable tracking inside crm.brandoptix.in along with regular performance reviews."
+    }
+  ],
+  "contact": {
+    "eyebrow": "Book a Meeting",
+    "headline": "Let's plan your next growth sprint.",
+    "subheadline": "Pick a date and time below. Your booking goes straight to our team portal for quick confirmation.",
+    "meetingTitle": "30-Min Strategy Call",
+    "meetingDescription": "Discuss your goals, ad strategy, or content needs directly with our team.",
+    "meetingDuration": "30 mins · Meet / Phone / Roorkee",
+    "availableTimeSlots": [
+      "10:30 AM IST",
+      "12:00 PM IST",
+      "02:30 PM IST",
+      "04:30 PM IST",
+      "06:00 PM IST"
+    ],
+    "serviceOptions": [
+      "Full-Funnel Growth (Paid Media + Creative)",
+      "Performance Marketing (Meta / Google / LinkedIn)",
+      "Social Media & Reels Production",
+      "Strategy Audit / Custom Retainer"
+    ],
+    "budgetOptions": [
+      "Exploring / Just Starting",
+      "₹25,000 – ₹60,000 / month",
+      "₹60,000 – ₹1,50,000 / month",
+      "₹1,50,000+ / month"
+    ]
+  },
+  "updatedAt": "2026-12-07T14:42:06.951Z",
+  "seo": {
+    "siteUrl": "https://media.brandoptix.in",
+    "defaultTitle": "Brandoptix Media - Digital Marketing & Creative Agency by Brandoptix",
+    "defaultDescription": "Brandoptix Media by Brandoptix delivers performance marketing (Meta, Google, LinkedIn Ads), social media management, and creative video production for growing businesses.",
+    "keywords": [
+      "Brandoptix Media",
+      "Brandoptix",
+      "Digital Marketing Agency India",
+      "Performance Marketing Agency",
+      "Meta Ads Agency",
+      "Google Ads Management",
+      "Social Media Marketing",
+      "Reels & Video Production",
+      "Digital Marketing Agency Roorkee"
+    ],
+    "ogImage": "/images/studio-direction.jpg"
+  },
+  "blogPosts": [
+    {
+      "id": "blog_1796340222216",
+      "slug": "growth-insight-mx86l6a0",
+      "title": "New Growth Marketing Article",
+      "category": "Performance Marketing",
+      "excerpt": "Concise summary of the strategy covered in this article.",
+      "content": "## Key Strategy Overview\n\nWrite clear, helpful paragraphs here.\n\n- Actionable takeaway one\n- Actionable takeaway two",
+      "coverImage": "/images/studio-direction.jpg",
+      "authorName": "Vicky Sharma",
+      "authorRole": "Founder and CEO",
+      "publishedAt": "2026-12-03",
+      "readTime": "4 min read",
+      "seoTitle": "",
+      "seoDescription": "",
+      "tags": [
+        "Digital Marketing",
+        "Brandoptix Media"
+      ],
+      "featured": true,
+      "published": true
+    }
+  ],
+  "pages": {
+    "servicesEyebrow": "Our Services",
+    "servicesHeadline": "Built to capture attention and convert demand.",
+    "servicesSubheadline": "Explore each service below or click any video card to watch original campaign examples.",
+    "servicesVideosHeading": "See how it works!",
+    "workEyebrow": "Our Work",
+    "workHeadline": "Work That Drives Results",
+    "workSubheadline": "Click any case study card to read the full breakdown and measurable outcomes.",
+    "blogEyebrow": "Growth Journal & SEO Insights",
+    "blogHeadline": "Practical playbooks on paid ads, reels & brand growth.",
+    "blogSubheadline": "Actionable strategies, creative frameworks, and campaign lessons from the Brandoptix Media team."
+  },
+  "tools": [],
+  "theme": {
+    "plumDeep": "#3E206D",
+    "violetPrimary": "#6B3BB3",
+    "lavenderSoft": "#F3EAF9",
+    "lilacAccent": "#A087C7",
+    "showPreloader": true
+  },
+  "homeSections": {
+    "showBrandLogos": true,
+    "brandLogosTitle": "Trusted By Growing Brands",
+    "showServices": true,
+    "servicesTitle": "What We Do",
+    "servicesCtaLabel": "All Services",
+    "showWork": true,
+    "workTitle": "Selected Work",
+    "workCtaLabel": "All Case Studies",
+    "showTestimonials": true,
+    "testimonialsTitle": "Client Stories",
+    "showTestimonialVideos": true,
+    "showTestimonialQuotes": true,
+    "showSocialReels": true,
+    "showBlog": true,
+    "blogTitle": "Latest Growth Insights",
+    "blogCtaLabel": "All Articles",
+    "showBooking": true
+  },
+  "clientBrands": [
+    {
+      "id": "br-brandoptix",
+      "name": "Brandoptix",
+      "url": "https://brandoptix.in",
+      "logoUrl": "/api/media/images/1796654477387-brx-media-transparent-logo.png"
+    },
+    {
+      "id": "br-binita",
+      "name": "Binita Ramchandani",
+      "logoUrl": "/api/media/images/1796654513775-brx-media-transparent-logo.png"
+    },
+    {
+      "id": "br-greenleaf",
+      "name": "GreenLeaf Store",
+      "logoUrl": "/api/media/images/1796654518652-brx-media-transparent-logo.png"
+    },
+    {
+      "id": "br-patel",
+      "name": "Patel Enterprises",
+      "logoUrl": "/api/media/images/1796654521908-brx-media-transparent-logo.png"
+    },
+    {
+      "id": "br-globalvision",
+      "name": "GlobalVision",
+      "logoUrl": "/api/media/images/1796654525850-brx-media-transparent-logo.png"
+    }
+  ],
+  "socialShowcase": {
+    "eyebrow": "Studio Reels",
+    "title": "Stories, shoots & campaign cuts from our desk.",
+    "description": "Click any reel cover to open the video directly.",
+    "ctaLabel": "Watch More Reels",
+    "ctaUrl": "https://www.instagram.com/brandoptix/",
+    "reelsEyebrow": "our reels",
+    "reels": [
+      {
+        "id": "reel-1",
+        "title": "Behind the Studio Lights",
+        "caption": "Production Day · 9:16 Reel",
+        "videoUrl": "https://www.instagram.com/brandoptix/",
+        "thumbnailUrl": "/images/studio-direction.jpg"
+      },
+      {
+        "id": "reel-2",
+        "title": "Shoot Setup & Framing",
+        "caption": "Creator Session · Brandoptix",
+        "videoUrl": "https://www.instagram.com/brandoptix/",
+        "thumbnailUrl": "/images/reel-filming.jpg"
+      },
+      {
+        "id": "reel-3",
+        "title": "Creative Hook Breakdown",
+        "caption": "Paid Social Sprint",
+        "videoUrl": "https://www.instagram.com/brandoptix/",
+        "thumbnailUrl": "/images/strategy-craft.jpg"
+      },
+      {
+        "id": "reel-4",
+        "title": "Client Campaign Launch",
+        "caption": "Studio Cut · 9:16",
+        "videoUrl": "https://www.instagram.com/brandoptix/",
+        "thumbnailUrl": "/images/creative-production.jpg"
+      }
+    ]
+  }
+}

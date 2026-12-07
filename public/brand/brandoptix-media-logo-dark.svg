@@ -1,0 +1,28 @@
+<svg width="212" height="74" viewBox="0 0 212 74" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <path
+    d="M23 14V44C23 53.9411 31.0589 62 41 62C50.9411 62 59 53.9411 59 44C59 34.0589 50.9411 26 41 26C31.0589 26 23 34.0589 23 44M41 62H196"
+    stroke="#FFFFFF"
+    stroke-width="6.5"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <path
+    d="M35.5 36.2C35.5 34.95 36.88 34.19 37.94 34.86L48.6 41.66C49.57 42.28 49.57 43.72 48.6 44.34L37.94 51.14C36.88 51.81 35.5 51.05 35.5 49.8V36.2Z"
+    fill="#FFFFFF"
+  />
+  <path
+    d="M159 4C159.95 9.15 162.85 12.05 168 13C162.85 13.95 159.95 16.85 159 22C158.05 16.85 155.15 13.95 150 13C155.15 12.05 158.05 9.15 159 4Z"
+    fill="#FFFFFF"
+  />
+  <text
+    x="70"
+    y="53"
+    fill="#FFFFFF"
+    font-family="Poppins, Segoe UI, Arial, sans-serif"
+    font-weight="700"
+    font-size="35"
+    letter-spacing="1.2"
+  >
+    MEDIA
+  </text>
+</svg>
