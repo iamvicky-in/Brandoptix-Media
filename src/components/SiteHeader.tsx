@@ -12,7 +12,7 @@ interface SiteHeaderProps {
 }
 
 const DEFAULT_NAV = [
-  { href: "/", label: "Home", enabled: true },
+  { href: "/", label: "Home", enabled: false },
   { href: "/services", label: "Services", enabled: true },
   { href: "/work", label: "Work", enabled: true },
   { href: "/blog", label: "Blog", enabled: true },

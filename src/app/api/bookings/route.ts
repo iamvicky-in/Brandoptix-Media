@@ -1,6 +1,8 @@
 import { NextRequest, NextResponse } from "next/server";
 import { isAdminAuthenticated } from "@/lib/auth";
 import { addBooking, getBookings } from "@/lib/storage";
+import { isValidPhoneNumber } from "libphonenumber-js";
+import { error } from "node:console";
 
 export async function GET() {
   const authenticated = await isAdminAuthenticated();
@@ -29,6 +31,14 @@ export async function POST(req: NextRequest) {
       return NextResponse.json(
         { error: "Please fill in your name, email, phone/WhatsApp, and service interest." },
         { status: 400 }
+      );
+    }
+
+
+    if (!isValidPhoneNumber(phone)) {
+      return NextResponse.json(
+        { error: "PLease enter a valid phone number" },
+        { status: 400 },
       );
     }
 

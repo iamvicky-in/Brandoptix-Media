@@ -3,6 +3,8 @@
 import React, { useMemo, useState } from "react";
 import { ContactPageContent, SiteSettings } from "@/lib/types";
 import { ArrowUpRightIcon, CheckIcon } from "./Icons";
+import { CountrySelector, usePhoneInput } from "react-international-phone";
+import "react-international-phone/style.css";
 
 interface BookingSectionProps {
   contact: ContactPageContent;
@@ -41,6 +43,7 @@ export function BookingSection({ contact, settings }: BookingSectionProps) {
     preferredDate: string;
     preferredTime: string;
   } | null>(null);
+
 
   async function handleSubmit(e: React.FormEvent) {
     e.preventDefault();
@@ -88,6 +91,15 @@ export function BookingSection({ contact, settings }: BookingSectionProps) {
       setSubmitting(false);
     }
   }
+
+  const { inputValue, handlePhoneValueChange, country, setCountry } =
+    usePhoneInput({
+      defaultCountry: "in",
+      value: phone,
+      onChange: (data) => {
+        setPhone(data.phone);
+      },
+    });
 
   return (
     <section
@@ -177,18 +189,32 @@ export function BookingSection({ contact, settings }: BookingSectionProps) {
                   type="text"
                   required
                   value={name}
-                  onChange={(e) => setName(e.target.value)}
+                  onChange={(e) =>
+                    setName(e.target.value.replace(/[^a-zA-A]/g, ""))
+                  }
                   placeholder="Your Name *"
                   className={fieldCls}
                 />
-                <input
-                  type="tel"
-                  required
-                  value={phone}
-                  onChange={(e) => setPhone(e.target.value)}
-                  placeholder="Phone / WhatsApp *"
-                  className={fieldCls}
-                />
+
+                <div className="relative w-full">
+                  <div className="absolute left-3 top-1/2 -translate-y-1/2 z-10 flex items-center">
+                    <CountrySelector
+                      selectedCountry={country.iso2}
+                      onSelect={(country) => setCountry(country.iso2)}
+                      buttonClassName="!border-0 !bg-transparent !p-0 !shadow-none !flex !flex-row !items-center !gap-1"
+                    />
+                  </div>
+
+                  <input
+                    type="tel"
+                    required
+                    value={inputValue}
+                    onChange={handlePhoneValueChange}
+                    placeholder="Phone / WhatsApp *"
+                    className={`w-full pl-16 ${fieldCls}`}
+                  />
+                </div>
+
               </div>
 
               <div className="grid gap-3.5 sm:grid-cols-2">

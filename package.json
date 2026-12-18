@@ -9,9 +9,11 @@
     "lint": "eslint"
   },
   "dependencies": {
+    "libphonenumber-js": "^1.13.19",
     "next": "16.5.0",
     "react": "19.3.1",
-    "react-dom": "19.3.1"
+    "react-dom": "19.3.1",
+    "react-international-phone": "^4.8.0"
   },
   "devDependencies": {
     "@tailwindcss/turbopack": "4.3.3",

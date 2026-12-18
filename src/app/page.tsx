@@ -11,6 +11,7 @@ import { TestimonialSlider } from "@/components/TestimonialSlider";
 import { TestimonialVideos } from "@/components/TestimonialVideos";
 import { BookingSection } from "@/components/BookingSection";
 import { ArrowRightIcon, ArrowUpRightIcon } from "@/components/Icons";
+import Image from "next/image";
 
 export const dynamic = "force-dynamic";
 
@@ -102,17 +103,23 @@ export default async function HomePage() {
             <div className="lg:col-span-7">
               <div className="relative">
                 <div className="overflow-hidden rounded-3xl bg-[#F3EAF9] aspect-[16/10] shadow-[0_24px_60px_rgba(36,17,66,0.12)]">
-                  <img
+                  <Image
                     src={hero.heroImage || "/images/studio-direction.jpg"}
                     alt="Brandoptix Media studio"
-                    className="h-full w-full object-cover"
+                    fill
+                    preload
+                    sizes="(max-width: 768px) 100vw, 50vw"
+                    className="object-cover"
                   />
                 </div>
                 <div className="hidden sm:block absolute -bottom-6 left-6 w-40 overflow-hidden rounded-2xl border-4 border-white bg-[#271248] aspect-[9/12] shadow-2xl">
-                  <img
+                  <Image
                     src={hero.secondaryHeroImage || "/images/reel-filming.jpg"}
                     alt="Creative reel shoot"
-                    className="h-full w-full object-cover"
+                    fill
+                    preload
+                    sizes="(max-width: 768px) 100vw, 50vw"
+                    className="object-cover"
                   />
                 </div>
               </div>
