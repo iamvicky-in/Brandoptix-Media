@@ -3,7 +3,7 @@ import { ADMIN_COOKIE_NAME } from "@/lib/auth";
 
 export async function POST() {
   const res = NextResponse.json({ authenticated: false });
-  res.cookies.set(ADMIN_COOKIE_NAME, "", {
+  res.cookies.set(ADMIN_COOKIE_NAME!, "", {
     httpOnly: true,
     sameSite: "lax",
     path: "/",

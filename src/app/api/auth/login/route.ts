@@ -23,7 +23,7 @@ export async function POST(req: NextRequest) {
 
     const token = createSessionToken();
     const res = NextResponse.json({ authenticated: true });
-    res.cookies.set(ADMIN_COOKIE_NAME, token, {
+    res.cookies.set(ADMIN_COOKIE_NAME!, token, {
       httpOnly: true,
       sameSite: "lax",
       secure: isHttps,
