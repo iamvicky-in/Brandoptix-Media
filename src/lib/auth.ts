@@ -1,10 +1,10 @@
 import crypto from "crypto";
 import { cookies } from "next/headers";
 
-export const ADMIN_COOKIE_NAME = "brandoptix_admin_session";
+export const ADMIN_COOKIE_NAME = process.env.ADMIN_COOKIE_NAME;
 
 function getAdminPassword(): string {
-  return process.env.ADMIN_PASSWORD || "brandoptix2026";
+  return process.env.ADMIN_PASSWORD as string;
 }
 
 function getSigningSecret(): string {
@@ -66,6 +66,6 @@ export function verifySessionToken(token: string | undefined): boolean {
 
 export async function isAdminAuthenticated(): Promise<boolean> {
   const cookieStore = await cookies();
-  const token = cookieStore.get(ADMIN_COOKIE_NAME)?.value;
+  const token = cookieStore.get(ADMIN_COOKIE_NAME!)?.value;
   return verifySessionToken(token);
 }

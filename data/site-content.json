@@ -29,6 +29,11 @@
     ],
     "navLinks": [
       {
+        "href": "/",
+        "label": "Home",
+        "enabled": true
+      },
+      {
         "href": "/services",
         "label": "Services",
         "enabled": true

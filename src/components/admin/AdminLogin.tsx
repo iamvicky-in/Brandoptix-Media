@@ -36,7 +36,7 @@ export function AdminLogin() {
   }
 
   return (
-    <div className="min-h-screen flex flex-col justify-between bg-[#FAF8FD] px-5 py-8">
+    <div className="min-h-screen relative  bg-[#FAF8FD] px-5 py-8">
       <div className="mx-auto w-full max-w-[460px] flex items-center justify-between">
         <Link href="/">
           <BrandLogo theme="light" />
@@ -49,7 +49,7 @@ export function AdminLogin() {
         </Link>
       </div>
 
-      <div className="mx-auto w-full max-w-[460px] rounded-[10px] border border-[#161616]/12 bg-white p-7 sm:p-9 shadow-[0_14px_40px_rgba(22,22,22,0.05)]">
+      <div className="absolute left-1/2 top-1/2 w-[calc(100%-32px)] max-w-[460px] -translate-x-1/2 -translate-y-1/2 rounded-[10px] border border-[#161616]/12 bg-white p-7 shadow-[0_14px_40px_rgba(22,22,22,0.05)] sm:p-9">
         <div className="inline-flex h-10 w-10 items-center justify-center rounded-[6px] bg-[#F3EAF9] text-[#6B3BB3]">
           <LockIcon className="w-5 h-5" />
         </div>
@@ -95,10 +95,6 @@ export function AdminLogin() {
           </button>
         </form>
       </div>
-
-      <p className="mx-auto text-center font-mono text-[11px] text-[#52505A]">
-        Configured via ADMIN_PASSWORD in .env.local
-      </p>
     </div>
   );
 }
