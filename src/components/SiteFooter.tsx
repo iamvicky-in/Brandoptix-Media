@@ -12,7 +12,7 @@ import {
   FaLinkedin,
 } from "react-icons/fa";
 import { FiArrowUpRight } from "react-icons/fi";
-import { SiGooglecalendar, SiGmail } from "react-icons/si";
+import { SiGmail } from "react-icons/si";
 
 interface SiteFooterProps {
   settings: SiteSettings;
@@ -45,7 +45,6 @@ export function SiteFooter({ settings }: SiteFooterProps) {
               href="/contact#book"
               className="group inline-flex items-center gap-2 rounded-full bg-[#6B3BB3] px-6 py-3 text-[14px] font-medium text-white transition-colors hover:bg-[#A087C7] hover:text-[#241142]"
             >
-              {/*<SiGooglecalendar size={32} color="#4285F4" />*/}
               <span>Book a Strategy Call</span>
               <ArrowUpRightIcon className="w-4 h-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
             </Link>
